@@ -81,7 +81,7 @@ const AboutUsPage = ({ setCurrentPage, currentPage }) => {
             {/* Top Badge */}
             <div className="inline-flex items-center gap-2 bg-[#F9D759] text-[#243453] px-4 py-2 rounded-full font-black uppercase tracking-widest text-xs 3xl:text-sm mb-6 shadow-lg">
               <ShieldCheck size={18} />
-              Family-Run Since 2007
+              Family-Run Since 1987
             </div>
 
             {/* Main Heading */}
@@ -93,7 +93,7 @@ const AboutUsPage = ({ setCurrentPage, currentPage }) => {
             {/* Subtext */}
             <p className="text-lg sm:text-xl text-slate-100 leading-relaxed mb-8 font-medium max-w-4xl mx-auto">
               Action Roofing was built on a legacy of integrity established by
-              our founder, Jai Tahsin, in 2007. Today, we carry that mission
+              our founder, Jai Tahsin, in 1987. Today, we carry that mission
               forward—pairing nearly two decades of family expertise with a
               commitment to honest advice and superior roofing craftsmanship.
             </p>
@@ -145,7 +145,7 @@ const AboutUsPage = ({ setCurrentPage, currentPage }) => {
                 Our Story
               </h2>
               <p className="text-lg 3xl:text-xl text-slate-600 leading-relaxed font-medium">
-                Action Roofing Services was founded in 2007 by my father, Jai
+                Action Roofing Services was founded in 1987 by my father, Jai
                 Tahsin, who built a strong reputation across Brighton & Hove for
                 reliable, high-quality roofing.
               </p>
@@ -295,7 +295,7 @@ const AboutUsPage = ({ setCurrentPage, currentPage }) => {
             <p className="text-slate-300 text-lg 3xl:text-xl font-medium">
               We provide a full range of roofing services for homeowners across
               Brighton & Hove, maintaining the high standards established by our
-              family since 2007.
+              family since 1987.
             </p>
           </div>
 

@@ -23,7 +23,7 @@ const LandingHero = () => {
         <img
           className="absolute inset-0 w-full h-full object-cover object-[15%_40%] lg:object-center"
           src="/images/Landing Page Roof.png"
-          alt="Action Roofing Brighton - Specialists Since 2007"
+          alt="Action Roofing Brighton - Specialists Since 1987"
         />
 
         {/* Dark Overlay */}
@@ -40,7 +40,7 @@ const LandingHero = () => {
                 <h1 className="text-3xl md:text-2xl lg:text-3xl 2xl:max-w-[60%] mx-auto 3xl:text-4xl font-extrabold leading-tight max-w-4xl">
                   Family-Run Roofing Specialists in{" "}
                   <span className="text-[#F9D759]">Brighton & Hove</span> Since
-                  2007
+                  1987
                 </h1>
               </div>
 

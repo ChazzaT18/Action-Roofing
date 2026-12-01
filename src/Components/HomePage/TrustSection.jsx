@@ -13,7 +13,7 @@ const TrustSection = () => {
             </h2>
             {/* Bumped to 2xl:text-xl */}
             <p className="text-lg 3xl:text-xl text-[#F9D759] font-bold">
-              Family-run roofing specialists serving Brighton & Hove since 2007.
+              Family-run roofing specialists serving Brighton & Hove since 1987.
             </p>
           </div>
 

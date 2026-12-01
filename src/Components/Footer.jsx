@@ -53,7 +53,7 @@ const Footer = () => {
               </Link>
               {/* Bumped to 2xl:text-lg */}
               <p className="text-slate-300 max-sm:text-sm mb-4 text-base 2xl:text-lg text-center leading-relaxed max-w-sm">
-                Specialist roofing contractors serving Brighton & Hove since 2007. 
+                Specialist roofing contractors serving Brighton & Hove since 1987. 
                 Family-run and dedicated to quality.
               </p>
             </div>
